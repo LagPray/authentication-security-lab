@@ -1,0 +1,5 @@
+Eventos: 17 | Falhas: 15 | Sucessos: 2
+Alertas: 3
+2026-01-01T10:00:48+00:00 | T1110.001 | origem=192.0.2.10 | serviço=FTP | conta=lab_ftp | 5 falhas
+2026-01-01T10:03:00+00:00 | T1110.001 | origem=192.0.2.20 | serviço=WEB | conta=lab_web | 5 falhas
+2026-01-01T10:04:30+00:00 | T1110.003 | origem=192.0.2.30 | serviço=SMB | múltiplas contas | 4 contas distintas
